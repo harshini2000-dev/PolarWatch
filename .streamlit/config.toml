@@ -1,0 +1,14 @@
+[theme]
+baseFontSize = 16
+baseRadius = "large"
+primaryColor = "#1F77C9"
+
+[theme.light]
+backgroundColor = "#F4F9FD"
+secondaryBackgroundColor = "#E3EFF8"
+textColor = "#0E2233"
+
+[theme.dark]
+backgroundColor = "#0B1622"
+secondaryBackgroundColor = "#14263A"
+textColor = "#EAF4FB"

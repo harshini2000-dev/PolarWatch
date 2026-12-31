@@ -1,0 +1,15 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+segmentation-models-pytorch
+streamlit>=1.50
+huggingface_hub
+scikit-learn==1.6.1
+joblib
+numpy
+pandas
+pillow
+plotly
+rasterio
+scipy
+matplotlib
